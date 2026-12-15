@@ -35,7 +35,7 @@ const captions: (Caption)[] = [
  [215,214,108,266,'#fac9bb','#fac8ba','#efad9b','#714528',[['FASHION STYLE',282],['SPECIALIST',300]]],
  [219,215,113,274,'#39471e','#283410','#232e0c','#eedba9',[['IMAGE MAKING',290],['SPECIALIST',308]]],
  [224,200,115,259,'#053350','#042135','#001d30','#eedba9',[['CERTIFIED',273],['EDUCATOR',291]]],
- [216,211,116,274,'#501d49','#390f33','#300b29','#eedba9',[['MASTER /',285],['CERTIFIED',299],['EXAMINER',313]]]
+ [216,211,116,274,'#501d49','#390f33','#300b29','#eedba9',[['MASTER',295]]]
 ];
 function MedalCaption({index,bounds}:{index:number;bounds:number[]}) {
  const id=index;
@@ -48,6 +48,6 @@ function MedalCaption({index,bounds}:{index:number;bounds:number[]}) {
    <stop stopColor={left}/><stop offset=".5" stopColor={mid}/><stop offset="1" stopColor={right}/>
   </linearGradient></defs>
   <path d={`M${x-half} ${top} H${x+half} A${r} ${r} 0 0 1 ${x-half} ${top}Z`} fill={`url(#medal-${id})`}/>
-  {lines.map(([label,baseline])=><text key={label} transform={`translate(${x} ${baseline}) scale(${bounds[2]/360} ${bounds[3]/360})`} textAnchor="middle"  fill={ink} style={{fontFamily:'Arial,sans-serif',fontWeight:400,fontSize:12.5,letterSpacing:1.2,stroke:ink,strokeWidth:0.42}}>{label}</text>)}
+  {lines.map(([label,baseline])=><text key={label} transform={`translate(${x} ${baseline}) scale(${bounds[2]/360} ${bounds[3]/360})`} textAnchor="middle"  fill={ink} style={{fontFamily:'Arial,sans-serif',fontWeight:400,fontSize:12.5,letterSpacing:1.2}}>{label}</text>)}
  </svg>;
 }
